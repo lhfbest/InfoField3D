@@ -7,6 +7,16 @@ Huan Lyu · Yawei Luo — ReLER Lab, Zhejiang University
 
 ![The two runs share one scene. The drawer favors a frontal view and the bowl and plate favor a top view.](assets/overview.jpg)
 
+## Implementation Notes
+
+This repository provides a streamlined and further optimized implementation of InfoField3D, developed after the experiments reported in the paper.
+
+The implementation preserves the core mathematical formulation of the differentiable information field, while introducing additional computational optimizations, including polynomial precomputation, efficient Gaussian integration, and CPU parallelization.
+
+These improvements enable efficient viewpoint optimization even on CPUs, without requiring a dedicated GPU. An optional CUDA backend is also provided.
+
+Implementation details and numerical results may differ from those reported in the paper.
+
 ## Start with the examples
 
 Run `uv run query.py` on a computer with an OpenGL 3.3 display. Alternatively install `python -m pip install -r requirements-query.txt` and run `python query.py`.
