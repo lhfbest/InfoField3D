@@ -3,10 +3,10 @@
 
 **Where should a camera look from to best observe a task?** InfoField3D turns a task-weighted surface into a differentiable function of the camera's 3D position.
 
-[Paper](https://arxiv.org/abs/2611.29230) · [Core](infofield3d.py) · [Example](example.py) · [MIT](LICENSE)  
+[Paper](https://arxiv.org/abs/2611.29230) · [Core](infofield3d.py) · [Example](example.py) · [MIT](LICENSE) · [Interactive Demo](https://lhfbest.github.io/InfoField3D/)  
 Huan Lyu · Yawei Luo — ReLER Lab, Zhejiang University
 
-![The two runs share one scene. The drawer favors a frontal view and the bowl and plate favor a top view.](assets/overview.jpg)
+[![The two runs share one scene. The drawer favors a frontal view and the bowl and plate favor a top view.](assets/overview.jpg)](https://lhfbest.github.io/InfoField3D/)
 
 ## Implementation Notes
 
