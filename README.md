@@ -1,4 +1,5 @@
 # InfoField3D
+**Paper:** [InfoField3D: Differentiable Information Field for Embodied Task-Oriented View Planning](https://arxiv.org/abs/2611.29230)
 
 **Where should a camera look from to best observe a task?** InfoField3D turns a task-weighted surface into a differentiable function of the camera's 3D position.
 
@@ -156,6 +157,19 @@ This repository covers field construction, querying and viewpoint search. Recons
 ## Citation and assets
 
 Huan Lyu and Yawei Luo. [InfoField3D: Differentiable Information Field for Embodied Task-Oriented View Planning](https://arxiv.org/abs/2611.29230). arXiv:2611.29230, 2026.
+
+```bibtex
+@misc{lyu2026infofield3ddifferentiableinformationfield,
+      title={InfoField3D: Differentiable Information Field for Embodied Task-Oriented View Planning}, 
+      author={Huan Lyu and Yawei Luo},
+      year={2026},
+      eprint={2611.29230},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2611.29230}, 
+}
+```
+
 
 The MIT license covers the source code. The example point clouds, scene geometry and materials come from the authors' experiments in [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO). Third-party assets retain their original terms.
 
