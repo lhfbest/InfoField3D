@@ -3,7 +3,7 @@
 
 **Where should a camera look from to best observe a task?** InfoField3D turns a task-weighted surface into a differentiable function of the camera's 3D position.
 
-[Paper](https://arxiv.org/abs/2611.29230) · [Core](infofield3d.py) · [Example](example.py) · [MIT](LICENSE) · [Interactive Demo](https://lhfbest.github.io/InfoField3D/)  
+[Paper](https://arxiv.org/abs/2611.29230) · [Core](infofield3d.py) · [Example](example.py) · [Interactive Demo](https://lhfbest.github.io/InfoField3D/)  
 Huan Lyu · Yawei Luo — ReLER Lab, Zhejiang University
 
 ## Implementation Notes
@@ -169,6 +169,6 @@ Huan Lyu and Yawei Luo. [InfoField3D: Differentiable Information Field for Embod
 ```
 
 
-The MIT license covers the source code. The example point clouds, scene geometry and materials come from the authors' experiments in [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO). Third-party assets retain their original terms.
+The [MIT license](LICENSE) covers the source code. The example point clouds, scene geometry and materials come from the authors' experiments in [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO). Third-party assets retain their original terms.
 
 The static display asset was exported from the authors’ LIBERO tabletop scene with its robot, fixtures and object textures. It is separate from the optimizer and is not covered by the code license. Check upstream asset terms before redistribution.
