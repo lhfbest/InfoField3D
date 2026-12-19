@@ -8,13 +8,9 @@ Huan Lyu · Yawei Luo — ReLER Lab, Zhejiang University
 
 ## Implementation Notes
 
-This repository provides a streamlined and further optimized implementation of InfoField3D, developed after the experiments reported in the paper.
-
-The implementation preserves the core mathematical formulation of the differentiable information field, while introducing additional computational optimizations, including polynomial precomputation, efficient Gaussian integration, and CPU parallelization.
+This repository provides a further optimized implementation of InfoField3D, developed after the experiments reported in the paper.
 
 These improvements enable efficient viewpoint optimization even on CPUs, without requiring a dedicated GPU. An optional CUDA backend is also provided.
-
-Implementation details and numerical results may differ from those reported in the paper.
 
 ## Start with the examples
 
