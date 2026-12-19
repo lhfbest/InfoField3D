@@ -8,9 +8,7 @@ Huan Lyu · Yawei Luo — ReLER Lab, Zhejiang University
 
 ## Implementation Notes
 
-This repository provides a further optimized implementation of InfoField3D, developed after the experiments reported in the paper.
-
-These improvements enable efficient viewpoint optimization even on CPUs, without requiring a dedicated GPU. An optional CUDA backend is also provided.
+This repository provides a further optimized implementation of InfoField3D. These improvements enable efficient viewpoint optimization even on CPUs, without requiring a dedicated GPU. An optional CUDA backend is also provided.
 
 ## Installation
 
