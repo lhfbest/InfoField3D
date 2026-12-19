@@ -20,6 +20,8 @@ python -m pip install -r requirements.txt
 
 ## Demo
 
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) before running the demo commands below.
+
 Run `uv run example.py` or `uv run query.py` on a computer with an OpenGL 3.3 display.
 
 ## Use your own point cloud
