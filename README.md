@@ -33,10 +33,6 @@ value, gradient = value_and_gradient(xyz, field)
 position, score = recommend(field, bounds, exclude=(center, radius))
 ```
 
-Use positions in metres, outward normals (both `N × 3`), and positive sample areas in m² (`N`). Supply nonnegative relevance per point (`N`) or per point and task role (`N × K`). Each role needs positive mass. For a new task, reuse the scene and call `condition` again.
-
-`bounds` gives three XYZ ranges; `exclude` is an optional `(center, radius)` ball. Keep candidate positions away from source centers. By default, `recommend` uses SHGO with SLSQP refinement; pass `start=xyz` for local SLSQP.
-
 ## Choosing a backend
 
 Start with CPU for interactive, one-camera queries. An accelerated CPU backend and a CUDA backend are optional; performance depends on the workload and hardware.
