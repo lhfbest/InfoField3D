@@ -82,5 +82,3 @@ Huan Lyu and Yawei Luo. [InfoField3D: Differentiable Information Field for Embod
 
 
 The [MIT license](LICENSE) covers the source code. The example point clouds, scene geometry and materials come from the authors' experiments in [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO). Third-party assets retain their original terms.
-
-The static display asset was exported from the authors’ LIBERO tabletop scene with its robot, fixtures and object textures. It is separate from the optimizer and is not covered by the code license. Check upstream asset terms before redistribution.
